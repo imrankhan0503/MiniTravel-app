@@ -1,5 +1,5 @@
 import { useState } from "react";
-import styles from "./Gallery.module.css";
+import styles from "./gallery.module.css";
 import { galleryData } from "../../data/data";
 import GalleryItem from "../GalleryItem";
 import Button from "../Button";
