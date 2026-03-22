@@ -1,0 +1,14 @@
+.btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  background: #f5c518;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 10px;
+  transition: transform 0.3s, background 0.3s;
+}
+.btn:hover {
+  background: #ffdb4d;
+  transform: scale(1.05);
+}

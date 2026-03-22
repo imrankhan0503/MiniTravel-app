@@ -1,0 +1,113 @@
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.section {
+  margin-bottom: 50px;
+}
+
+.cityTitle {
+  margin-bottom: 15px;
+  font-size: 1.6rem;
+  color: #1b263b;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+/* CARD HOVER EFFECT */
+.grid div {
+  cursor: pointer;
+}
+
+/* MODAL */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 200;
+  backdrop-filter: blur(4px);
+  
+  
+}
+
+.modalContent {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  max-width: 500px;
+  width: 90%;
+  text-align: center;
+  animation: popUp 0.3s ease;
+  
+  
+}
+
+.modalContent img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.modalContent h2 {
+  margin-bottom: 10px;
+}
+
+.modalContent p {
+  color: #555;
+  line-height: 1.5;
+}
+
+.modalContent button {
+  margin-top: 15px;
+  padding: 8px 16px;
+  border: none;
+  background: #f5c518;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.modalContent button:hover {
+  transform: scale(1.05);
+}
+
+/* animation */
+@keyframes popUp {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
