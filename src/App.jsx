@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 import Navigation from "./components/Navigation";
 import Home from "./components/Home";
@@ -10,7 +11,7 @@ function App() {
   return (
     <div>
       <Navigation setCurrentPage={setCurrentPage} />
-      {currentPage === null && <Home setCurrentPage={setCurrentPage} />}
+      {!currentPage && <Home setCurrentPage={setCurrentPage} />}
       {currentPage === "places" && <Places setCurrentPage={setCurrentPage} />}
       {currentPage === "gallery" && <Gallery setCurrentPage={setCurrentPage} />}
     </div>
